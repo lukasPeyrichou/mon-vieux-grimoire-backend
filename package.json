@@ -22,7 +22,7 @@
     "mongoose": "^9.11.4",
     "mongoose-unique-validator": "^6.1.1",
     "multer": "^2.5.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@babel/core": "^8.1.3",
